@@ -1,0 +1,41 @@
+*{
+    font-family: "Nunito", sans-serif;
+}
+
+h1{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 40px;
+}
+h2{
+    color: #a21242;
+}
+
+.padre{
+    height: 100vh;
+}
+.box{
+    min-height: 20%;
+    background-color: rgb(172, 20, 20);
+    color: white;
+}
+
+.image{
+    height: 100vh;
+    background-image: linear-gradient(rgba(255, 255, 255, 0.5), rgba(171, 21, 41, 0.5)), url(./image/image1.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+.image li{
+    list-style: none;
+}
+li a{
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+}
+
+.change:hover{
+    background-color: rgb(150, 26, 174);
+    transition: 0.5s;
+}
